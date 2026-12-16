@@ -269,6 +269,10 @@ a small stand-in for Postman's `pm` object): 152 requests, 388 test assertions, 
   passwords right after the first start, or remove the demo users from the seed.
 - An order can have at most 50 lines, so its total always stays under the payment limit.
 
+## Project Presentation
+
+[View Project Presentation (PDF)](docs/Restaurant-Management-System-Presentation.pdf)
+
 **Developed by:** Malak Obaid
 **Course:** ASP .NET 
 **Project:** Final Project – Restaurant Management System
