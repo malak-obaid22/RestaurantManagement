@@ -4,8 +4,6 @@ A layered ASP.NET Core Web API for running one restaurant: menu and recipes, kit
 tables and reservations, orders from the table to the kitchen to the cashier, payments, customers with
 loyalty points, and staff accounts with roles.
 
-Built for the .NET Core final project (domain 3: Full Restaurant Management System).
-
 ## Contents
 
 - [Solution structure](#solution-structure)
