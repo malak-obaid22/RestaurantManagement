@@ -1,4 +1,4 @@
-# Restaurant Management System (.NET 8 Web API)
+# Restaurant Management System (ASP .NET)
 
 A layered ASP.NET Core Web API for running one restaurant: menu and recipes, kitchen stock and suppliers,
 tables and reservations, orders from the table to the kitchen to the cashier, payments, customers with
