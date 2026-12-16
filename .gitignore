@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+*.swp
+
+# Logs written by Serilog
+**/Logs/
+
+# Test run output
+tests/test-results*.json
+tests/__pycache__/
+
+# Local secrets (never commit real keys or passwords)
+appsettings.*.local.json
+*.pfx
