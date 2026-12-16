@@ -20,7 +20,7 @@ Built for the .NET Core final project (domain 3: Full Restaurant Management Syst
 - [Tests and Postman](#tests-and-postman)
 - [Requirement checklist](#requirement-checklist)
 - [Known limits](#known-limits)
-- [Upload to GitHub](#upload-to-github)
+
 
 ## Solution structure
 
@@ -271,19 +271,6 @@ a small stand-in for Postman's `pm` object): 152 requests, 388 test assertions, 
   passwords right after the first start, or remove the demo users from the seed.
 - An order can have at most 50 lines, so its total always stays under the payment limit.
 
-## Upload to GitHub
-
-In Visual Studio: **Git > Create Git Repository**, choose GitHub, give the repository a name and press **Create and Push**.
-
-Or from a terminal in this folder:
-
-```
-git init
-git add .
-git commit -m "Restaurant Management System final project"
-git branch -M main
-git remote add origin https://github.com/<your-user>/RestaurantManagement.git
-git push -u origin main
-```
-
-`bin/`, `obj/` and `Logs/` are ignored by `.gitignore`.
+**Developed by:** Malak Obaid
+**Course:** ASP .NET 
+**Project:** Final Project – Restaurant Management System
